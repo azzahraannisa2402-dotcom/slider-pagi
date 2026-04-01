@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <style>
+  body {
+    margin: 0;
+    font-family: Arial;
+  }
+
+  .slider {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  }
+
+  .active {
+    display: flex;
+  }
+
+  h1 {
+    font-size: 50px;
+    color: white;
+  }
+
+  p {
+    color: white;
+    font-size: 20px;
+  }
+</style>
+  <meta charset="UTF-8">
+  <title>Morning Love</title>
+</head>
+<body>
+    <h1>Hai, My Lovely Day<3 </h1>
+    <div class="slider">
+  <div class="slide active">
+    <h1>Good Mowninggg My Lovely Dayyy☀️</h1>
+    <p>Jangan Lupa Sarapan Yes!</p>
+  </div>
+
+  <div class="slide">
+    <h1>Ngopi Dulu Aja Sih☕</h1>
+    <p>Biar fokus ngeliatin cogan</p>
+  </div>
+
+  <div class="slide">
+    <h1>SALAM DARI PACAR JENOOOOO</h1>
+  </div>
+</div>
+
+<script>
+  let slides = document.querySelectorAll('.slide');
+  let index = 0;
+
+  function showSlide() {
+    slides.forEach(s => s.classList.remove('active'));
+    slides[index].classList.add('active');
+    index = (index + 1) % slides.length;
+  }
+
+  setInterval(showSlide, 3000);
+</script>
+<div class="slide active" style="background-image: url('https://source.unsplash.com/1600x900/?sunrise'); background-size: cover;"></div>
+
+</body>
+</html>
